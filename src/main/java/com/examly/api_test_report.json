@@ -1,0 +1,569 @@
+[
+  {
+    "id": "setup_register_job_seeker",
+    "method": "POST",
+    "path": "/api/auth/register",
+    "category": "Setup",
+    "status_code": 200,
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "id": "setup_login_job_seeker",
+    "method": "POST",
+    "path": "/api/auth/login",
+    "category": "Setup",
+    "status_code": 200,
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "id": "setup_register_recruiter",
+    "method": "POST",
+    "path": "/api/auth/register",
+    "category": "Setup",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "could not execute statement [Duplicate entry '9999999999' for key 'users.UK9q63snka3mdh91as4io72espi'] [insert into users (active,created_at,email,ema"
+  },
+  {
+    "id": "setup_login_recruiter",
+    "method": "POST",
+    "path": "/api/auth/login",
+    "category": "Setup",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "Bad credentials"
+  },
+  {
+    "id": "auth_logout",
+    "method": "POST",
+    "path": "/api/auth/logout",
+    "category": "Authentication",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/auth/logout."
+  },
+  {
+    "id": "auth_refresh",
+    "method": "POST",
+    "path": "/api/auth/refresh",
+    "category": "Authentication",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/auth/refresh."
+  },
+  {
+    "id": "auth_forgot_password",
+    "method": "POST",
+    "path": "/api/auth/forgot-password",
+    "category": "Authentication",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/auth/forgot-password."
+  },
+  {
+    "id": "auth_reset_password",
+    "method": "POST",
+    "path": "/api/auth/reset-password",
+    "category": "Authentication",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/auth/reset-password."
+  },
+  {
+    "id": "auth_verify_email",
+    "method": "GET",
+    "path": "/api/auth/verify-email/dummy-token",
+    "category": "Authentication",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/auth/verify-email/dummy-token."
+  },
+  {
+    "id": "users_get_profile",
+    "method": "GET",
+    "path": "/api/users/profile",
+    "category": "User Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: \"profile\""
+  },
+  {
+    "id": "users_update_profile",
+    "method": "PUT",
+    "path": "/api/users/profile",
+    "category": "User Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: \"profile\""
+  },
+  {
+    "id": "users_get_settings",
+    "method": "GET",
+    "path": "/api/users/settings",
+    "category": "User Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: \"settings\""
+  },
+  {
+    "id": "users_update_settings",
+    "method": "PUT",
+    "path": "/api/users/settings",
+    "category": "User Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: \"settings\""
+  },
+  {
+    "id": "users_upload_photo",
+    "method": "POST",
+    "path": "/api/users/upload-photo",
+    "category": "User Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "Request method 'POST' is not supported"
+  },
+  {
+    "id": "templates_list",
+    "method": "GET",
+    "path": "/api/templates",
+    "category": "Template Management",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "templates_get_one",
+    "method": "GET",
+    "path": "/api/templates/1",
+    "category": "Template Management",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "templates_categories",
+    "method": "GET",
+    "path": "/api/templates/categories",
+    "category": "Template Management",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "templates_premium",
+    "method": "GET",
+    "path": "/api/templates/premium",
+    "category": "Template Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: \"premium\""
+  },
+  {
+    "id": "templates_preview",
+    "method": "POST",
+    "path": "/api/templates/1/preview",
+    "category": "Template Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/templates/1/preview."
+  },
+  {
+    "id": "resumes_create",
+    "method": "POST",
+    "path": "/api/resumes",
+    "category": "Resume Management",
+    "status_code": 200,
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "id": "resumes_list",
+    "method": "GET",
+    "path": "/api/resumes",
+    "category": "Resume Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "Request method 'GET' is not supported"
+  },
+  {
+    "id": "resumes_get_one",
+    "method": "GET",
+    "path": "/api/resumes/9",
+    "category": "Resume Management",
+    "status_code": 200,
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "id": "resumes_update",
+    "method": "PUT",
+    "path": "/api/resumes/9",
+    "category": "Resume Management",
+    "status_code": 200,
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "id": "resumes_duplicate",
+    "method": "POST",
+    "path": "/api/resumes/9/duplicate",
+    "category": "Resume Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/resumes/9/duplicate."
+  },
+  {
+    "id": "resumes_versions",
+    "method": "GET",
+    "path": "/api/resumes/9/versions",
+    "category": "Resume Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/resumes/9/versions."
+  },
+  {
+    "id": "resumes_share",
+    "method": "POST",
+    "path": "/api/resumes/9/share",
+    "category": "Resume Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/resumes/9/share."
+  },
+  {
+    "id": "resumes_export_pdf",
+    "method": "POST",
+    "path": "/api/resumes/9/export/pdf",
+    "category": "Resume Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/resumes/9/export/pdf."
+  },
+  {
+    "id": "resumes_export_word",
+    "method": "POST",
+    "path": "/api/resumes/9/export/word",
+    "category": "Resume Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/resumes/9/export/word."
+  },
+  {
+    "id": "resumes_delete",
+    "method": "DELETE",
+    "path": "/api/resumes/9",
+    "category": "Resume Management",
+    "status_code": 200,
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "id": "content_skills",
+    "method": "GET",
+    "path": "/api/skills",
+    "category": "Content Management",
+    "status_code": 200,
+    "result": "PASS",
+    "note": ""
+  },
+  {
+    "id": "content_analyze",
+    "method": "POST",
+    "path": "/api/content/analyze",
+    "category": "Content Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/content/analyze."
+  },
+  {
+    "id": "content_suggest",
+    "method": "POST",
+    "path": "/api/content/suggest",
+    "category": "Content Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/content/suggest."
+  },
+  {
+    "id": "content_keywords",
+    "method": "GET",
+    "path": "/api/content/keywords/technology",
+    "category": "Content Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/content/keywords/technology."
+  },
+  {
+    "id": "content_spell_check",
+    "method": "POST",
+    "path": "/api/content/spell-check",
+    "category": "Content Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/content/spell-check."
+  },
+  {
+    "id": "recruiter_candidates",
+    "method": "GET",
+    "path": "/api/recruiter/candidates",
+    "category": "Recruiter",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "recruiter_candidate_profile",
+    "method": "GET",
+    "path": "/api/recruiter/candidates/1",
+    "category": "Recruiter",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "recruiter_contact_candidate",
+    "method": "POST",
+    "path": "/api/recruiter/candidates/1/contact",
+    "category": "Recruiter",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "recruiter_pipeline",
+    "method": "GET",
+    "path": "/api/recruiter/pipeline",
+    "category": "Recruiter",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "recruiter_pipeline_move",
+    "method": "POST",
+    "path": "/api/recruiter/pipeline/move",
+    "category": "Recruiter",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "recruiter_analytics",
+    "method": "GET",
+    "path": "/api/recruiter/analytics",
+    "category": "Recruiter",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "search_candidates",
+    "method": "GET",
+    "path": "/api/search/candidates",
+    "category": "Search",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "search_save",
+    "method": "POST",
+    "path": "/api/search/save",
+    "category": "Search",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "search_saved",
+    "method": "GET",
+    "path": "/api/search/saved",
+    "category": "Search",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "search_suggestions",
+    "method": "GET",
+    "path": "/api/search/suggestions",
+    "category": "Search",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "search_delete_saved",
+    "method": "DELETE",
+    "path": "/api/search/saved/1",
+    "category": "Search",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "analytics_resume",
+    "method": "GET",
+    "path": "/api/analytics/resume/9",
+    "category": "Analytics",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/analytics/resume/9."
+  },
+  {
+    "id": "analytics_profile",
+    "method": "GET",
+    "path": "/api/analytics/profile",
+    "category": "Analytics",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/analytics/profile."
+  },
+  {
+    "id": "analytics_market_trends",
+    "method": "GET",
+    "path": "/api/analytics/market-trends",
+    "category": "Analytics",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/analytics/market-trends."
+  },
+  {
+    "id": "analytics_skills_demand",
+    "method": "GET",
+    "path": "/api/analytics/skills-demand",
+    "category": "Analytics",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/analytics/skills-demand."
+  },
+  {
+    "id": "analytics_salary_trends",
+    "method": "GET",
+    "path": "/api/analytics/salary-trends",
+    "category": "Analytics",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/analytics/salary-trends."
+  },
+  {
+    "id": "subscriptions_plans",
+    "method": "GET",
+    "path": "/api/subscriptions/plans",
+    "category": "Subscription",
+    "status_code": 401,
+    "result": "FAIL",
+    "note": ""
+  },
+  {
+    "id": "subscriptions_subscribe",
+    "method": "POST",
+    "path": "/api/subscriptions/subscribe",
+    "category": "Subscription",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/subscriptions/subscribe."
+  },
+  {
+    "id": "subscriptions_upgrade",
+    "method": "PUT",
+    "path": "/api/subscriptions/upgrade",
+    "category": "Subscription",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/subscriptions/upgrade."
+  },
+  {
+    "id": "subscriptions_billing",
+    "method": "GET",
+    "path": "/api/subscriptions/billing",
+    "category": "Subscription",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/subscriptions/billing."
+  },
+  {
+    "id": "subscriptions_payment_method",
+    "method": "POST",
+    "path": "/api/subscriptions/payment-method",
+    "category": "Subscription",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/subscriptions/payment-method."
+  },
+  {
+    "id": "subscriptions_cancel",
+    "method": "POST",
+    "path": "/api/subscriptions/cancel",
+    "category": "Subscription",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/subscriptions/cancel."
+  },
+  {
+    "id": "notifications_list",
+    "method": "GET",
+    "path": "/api/notifications",
+    "category": "Notification",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/notifications."
+  },
+  {
+    "id": "notifications_mark_read",
+    "method": "PUT",
+    "path": "/api/notifications/1/read",
+    "category": "Notification",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/notifications/1/read."
+  },
+  {
+    "id": "notifications_preferences",
+    "method": "POST",
+    "path": "/api/notifications/preferences",
+    "category": "Notification",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/notifications/preferences."
+  },
+  {
+    "id": "notifications_unread_count",
+    "method": "GET",
+    "path": "/api/notifications/unread-count",
+    "category": "Notification",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/notifications/unread-count."
+  },
+  {
+    "id": "files_upload",
+    "method": "POST",
+    "path": "/api/files/upload",
+    "category": "File Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/files/upload."
+  },
+  {
+    "id": "files_download",
+    "method": "GET",
+    "path": "/api/files/1",
+    "category": "File Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/files/1."
+  },
+  {
+    "id": "files_delete",
+    "method": "DELETE",
+    "path": "/api/files/1",
+    "category": "File Management",
+    "status_code": 500,
+    "result": "FAIL",
+    "note": "No static resource api/files/1."
+  }
+]

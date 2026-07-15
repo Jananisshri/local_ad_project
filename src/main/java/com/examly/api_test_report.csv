@@ -1,0 +1,64 @@
+id,method,path,category,status_code,result,note
+setup_register_job_seeker,POST,/api/auth/register,Setup,200,PASS,
+setup_login_job_seeker,POST,/api/auth/login,Setup,200,PASS,
+setup_register_recruiter,POST,/api/auth/register,Setup,500,FAIL,"could not execute statement [Duplicate entry '9999999999' for key 'users.UK9q63snka3mdh91as4io72espi'] [insert into users (active,created_at,email,ema"
+setup_login_recruiter,POST,/api/auth/login,Setup,500,FAIL,Bad credentials
+auth_logout,POST,/api/auth/logout,Authentication,500,FAIL,No static resource api/auth/logout.
+auth_refresh,POST,/api/auth/refresh,Authentication,500,FAIL,No static resource api/auth/refresh.
+auth_forgot_password,POST,/api/auth/forgot-password,Authentication,500,FAIL,No static resource api/auth/forgot-password.
+auth_reset_password,POST,/api/auth/reset-password,Authentication,500,FAIL,No static resource api/auth/reset-password.
+auth_verify_email,GET,/api/auth/verify-email/dummy-token,Authentication,500,FAIL,No static resource api/auth/verify-email/dummy-token.
+users_get_profile,GET,/api/users/profile,User Management,500,FAIL,"Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: ""profile"""
+users_update_profile,PUT,/api/users/profile,User Management,500,FAIL,"Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: ""profile"""
+users_get_settings,GET,/api/users/settings,User Management,500,FAIL,"Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: ""settings"""
+users_update_settings,PUT,/api/users/settings,User Management,500,FAIL,"Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: ""settings"""
+users_upload_photo,POST,/api/users/upload-photo,User Management,500,FAIL,Request method 'POST' is not supported
+templates_list,GET,/api/templates,Template Management,401,FAIL,
+templates_get_one,GET,/api/templates/1,Template Management,401,FAIL,
+templates_categories,GET,/api/templates/categories,Template Management,401,FAIL,
+templates_premium,GET,/api/templates/premium,Template Management,500,FAIL,"Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.lang.Long'; For input string: ""premium"""
+templates_preview,POST,/api/templates/1/preview,Template Management,500,FAIL,No static resource api/templates/1/preview.
+resumes_create,POST,/api/resumes,Resume Management,200,PASS,
+resumes_list,GET,/api/resumes,Resume Management,500,FAIL,Request method 'GET' is not supported
+resumes_get_one,GET,/api/resumes/9,Resume Management,200,PASS,
+resumes_update,PUT,/api/resumes/9,Resume Management,200,PASS,
+resumes_duplicate,POST,/api/resumes/9/duplicate,Resume Management,500,FAIL,No static resource api/resumes/9/duplicate.
+resumes_versions,GET,/api/resumes/9/versions,Resume Management,500,FAIL,No static resource api/resumes/9/versions.
+resumes_share,POST,/api/resumes/9/share,Resume Management,500,FAIL,No static resource api/resumes/9/share.
+resumes_export_pdf,POST,/api/resumes/9/export/pdf,Resume Management,500,FAIL,No static resource api/resumes/9/export/pdf.
+resumes_export_word,POST,/api/resumes/9/export/word,Resume Management,500,FAIL,No static resource api/resumes/9/export/word.
+resumes_delete,DELETE,/api/resumes/9,Resume Management,200,PASS,
+content_skills,GET,/api/skills,Content Management,200,PASS,
+content_analyze,POST,/api/content/analyze,Content Management,500,FAIL,No static resource api/content/analyze.
+content_suggest,POST,/api/content/suggest,Content Management,500,FAIL,No static resource api/content/suggest.
+content_keywords,GET,/api/content/keywords/technology,Content Management,500,FAIL,No static resource api/content/keywords/technology.
+content_spell_check,POST,/api/content/spell-check,Content Management,500,FAIL,No static resource api/content/spell-check.
+recruiter_candidates,GET,/api/recruiter/candidates,Recruiter,401,FAIL,
+recruiter_candidate_profile,GET,/api/recruiter/candidates/1,Recruiter,401,FAIL,
+recruiter_contact_candidate,POST,/api/recruiter/candidates/1/contact,Recruiter,401,FAIL,
+recruiter_pipeline,GET,/api/recruiter/pipeline,Recruiter,401,FAIL,
+recruiter_pipeline_move,POST,/api/recruiter/pipeline/move,Recruiter,401,FAIL,
+recruiter_analytics,GET,/api/recruiter/analytics,Recruiter,401,FAIL,
+search_candidates,GET,/api/search/candidates,Search,401,FAIL,
+search_save,POST,/api/search/save,Search,401,FAIL,
+search_saved,GET,/api/search/saved,Search,401,FAIL,
+search_suggestions,GET,/api/search/suggestions,Search,401,FAIL,
+search_delete_saved,DELETE,/api/search/saved/1,Search,401,FAIL,
+analytics_resume,GET,/api/analytics/resume/9,Analytics,500,FAIL,No static resource api/analytics/resume/9.
+analytics_profile,GET,/api/analytics/profile,Analytics,500,FAIL,No static resource api/analytics/profile.
+analytics_market_trends,GET,/api/analytics/market-trends,Analytics,500,FAIL,No static resource api/analytics/market-trends.
+analytics_skills_demand,GET,/api/analytics/skills-demand,Analytics,500,FAIL,No static resource api/analytics/skills-demand.
+analytics_salary_trends,GET,/api/analytics/salary-trends,Analytics,500,FAIL,No static resource api/analytics/salary-trends.
+subscriptions_plans,GET,/api/subscriptions/plans,Subscription,401,FAIL,
+subscriptions_subscribe,POST,/api/subscriptions/subscribe,Subscription,500,FAIL,No static resource api/subscriptions/subscribe.
+subscriptions_upgrade,PUT,/api/subscriptions/upgrade,Subscription,500,FAIL,No static resource api/subscriptions/upgrade.
+subscriptions_billing,GET,/api/subscriptions/billing,Subscription,500,FAIL,No static resource api/subscriptions/billing.
+subscriptions_payment_method,POST,/api/subscriptions/payment-method,Subscription,500,FAIL,No static resource api/subscriptions/payment-method.
+subscriptions_cancel,POST,/api/subscriptions/cancel,Subscription,500,FAIL,No static resource api/subscriptions/cancel.
+notifications_list,GET,/api/notifications,Notification,500,FAIL,No static resource api/notifications.
+notifications_mark_read,PUT,/api/notifications/1/read,Notification,500,FAIL,No static resource api/notifications/1/read.
+notifications_preferences,POST,/api/notifications/preferences,Notification,500,FAIL,No static resource api/notifications/preferences.
+notifications_unread_count,GET,/api/notifications/unread-count,Notification,500,FAIL,No static resource api/notifications/unread-count.
+files_upload,POST,/api/files/upload,File Management,500,FAIL,No static resource api/files/upload.
+files_download,GET,/api/files/1,File Management,500,FAIL,No static resource api/files/1.
+files_delete,DELETE,/api/files/1,File Management,500,FAIL,No static resource api/files/1.
